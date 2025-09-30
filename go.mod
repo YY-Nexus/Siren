@@ -3,7 +3,6 @@ module github.com/en/siren
 go 1.14
 
 require (
-	github.com/BurntSushi/toml v0.3.1 // indirect
 	github.com/allegro/bigcache v1.1.0 // indirect
 	github.com/aristanetworks/goarista v0.0.0-20181220211322-0ca71131d8f7 // indirect
 	github.com/auth0/go-jwt-middleware v0.0.0-20170425171159-5493cabe49f7
@@ -16,8 +15,7 @@ require (
 	github.com/ethereum/go-ethereum v1.8.20
 	github.com/go-stack/stack v1.8.0 // indirect
 	github.com/gofrs/uuid v3.1.0+incompatible
-	github.com/golang/protobuf v1.2.0
-	github.com/golang/snappy v0.0.0-20180518054509-2e65f85255db // indirect
+	github.com/golang/protobuf v1.5.3
 	github.com/gomodule/redigo v2.0.0+incompatible
 	github.com/gopherjs/gopherjs v0.0.0-20181103185306-d547d1d9531e // indirect
 	github.com/gorilla/context v1.1.1 // indirect
@@ -37,7 +35,7 @@ require (
 	github.com/syndtr/goleveldb v0.0.0-20181128100959-b001fa50d6b2 // indirect
 	github.com/tyler-smith/go-bip39 v1.0.0 // indirect
 	github.com/urfave/negroni v1.0.0
-	golang.org/x/net v0.0.0-20181217023233-e147a9138326
-	google.golang.org/grpc v1.17.0
+	golang.org/x/net v0.9.0
+	google.golang.org/grpc v1.56.3
 	gopkg.in/natefinch/npipe.v2 v2.0.0-20160621034901-c1b8fa8bdcce // indirect
 )
